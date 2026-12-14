@@ -11,7 +11,7 @@ import {getEnv} from './lib/env';
 const env = getEnv()
 const app = express()
 
-const rawJson = express.raw({type:"appication/json", limit: "1mb"})
+const rawJson = express.raw({type:"application/json", limit: "1mb"})
 app.post("/webhooks/clerk", rawJson, (req, res) => {
     void clerkWebhookHandler(req, res)
 })
